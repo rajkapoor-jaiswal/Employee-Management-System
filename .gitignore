@@ -33,3 +33,4 @@ Thumbs.db
 # Kubernetes secrets
 k8s/*secret*.yaml
 !k8s/backend-secret.example.yaml
+backend/ci.db
